@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: r-pan-server
+  output: #支持打印彩色
+    ansi:
+      enabled: always
+  mvc:
+    servlet:
+      load-on-startup: 1
+  servlet:
+    multipart:
+      max-file-size: 3072MB
+      max-request-size: 3072MB
+
+
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+        exclude: env
+
+swagger2:
+  show: true
+  group-name: ${spring.application.name}
+  base-package: com.imooc.pan
+  title: r-pan-server docs
+  description: r-pan-server docs
+  terms-of-service-url: http://127.0.0.1:${server.port}
+  contact-name: LJM
+  contact-url: https://blog.csdn.net/weixin_53142722
+  contact-email: 1657544279@qq.com
+  version: 1.0
+
+logging:
+#  file: ${user.home}/logs/${spring.application.name}/${spring.application.name}.log
+  file: ${user.home}/logs/${spring.application.name}/${spring.application.name}.log
+  level:
+    root: INFO

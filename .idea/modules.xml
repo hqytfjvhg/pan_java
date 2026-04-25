@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/bloom-filter/bloom-fileter-loacl/bloom-fileter-loacl.iml" filepath="$PROJECT_DIR$/r-pan-framework/bloom-filter/bloom-fileter-loacl/bloom-fileter-loacl.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/bloom-filter/bloom-filter.iml" filepath="$PROJECT_DIR$/r-pan-framework/bloom-filter/bloom-filter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/bloom-filter/bloom-filter-core/bloom-filter-core.iml" filepath="$PROJECT_DIR$/r-pan-framework/bloom-filter/bloom-filter-core/bloom-filter-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/cache/cache.iml" filepath="$PROJECT_DIR$/r-pan-framework/cache/cache.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/cache/cache-core/cache-core.iml" filepath="$PROJECT_DIR$/r-pan-framework/cache/cache-core/cache-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/cache/cache-redis/cache-redis.iml" filepath="$PROJECT_DIR$/r-pan-framework/cache/cache-redis/cache-redis.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/cache/caffeine/caffeine.iml" filepath="$PROJECT_DIR$/r-pan-framework/cache/caffeine/caffeine.iml" />
+      <module fileurl="file://$PROJECT_DIR$/framework/core/core.iml" filepath="$PROJECT_DIR$/framework/core/core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/distribution/distribution.iml" filepath="$PROJECT_DIR$/distribution/distribution.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/framework.iml" filepath="$PROJECT_DIR$/r-pan-framework/framework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/lock/local-lock/local-lock.iml" filepath="$PROJECT_DIR$/r-pan-framework/lock/local-lock/local-lock.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/lock/lock.iml" filepath="$PROJECT_DIR$/r-pan-framework/lock/lock.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/lock/lock-core/lock-core.iml" filepath="$PROJECT_DIR$/r-pan-framework/lock/lock-core/lock-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/lock/lock-redis/lock-redis.iml" filepath="$PROJECT_DIR$/r-pan-framework/lock/lock-redis/lock-redis.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/orm/mybatis-plus/mybatis-plus.iml" filepath="$PROJECT_DIR$/r-pan-framework/orm/mybatis-plus/mybatis-plus.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/orm/orm.iml" filepath="$PROJECT_DIR$/r-pan-framework/orm/orm.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/r-pan.iml" filepath="$PROJECT_DIR$/.idea/r-pan.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/core/r-pan-core.iml" filepath="$PROJECT_DIR$/r-pan-framework/core/r-pan-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/framework/r-pan-framework.iml" filepath="$PROJECT_DIR$/framework/r-pan-framework.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/swagger2/r-pan-swagger2.iml" filepath="$PROJECT_DIR$/r-pan-framework/swagger2/r-pan-swagger2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/web/r-pan-web.iml" filepath="$PROJECT_DIR$/r-pan-framework/web/r-pan-web.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/schedule/schedule.iml" filepath="$PROJECT_DIR$/r-pan-framework/schedule/schedule.iml" />
+      <module fileurl="file://$PROJECT_DIR$/server/server.iml" filepath="$PROJECT_DIR$/server/server.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/storage-engine/storage-engine.iml" filepath="$PROJECT_DIR$/r-pan-framework/storage-engine/storage-engine.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/storage-engine/storage-engine-core/storage-engine-core.iml" filepath="$PROJECT_DIR$/r-pan-framework/storage-engine/storage-engine-core/storage-engine-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/storage-engine/storage-engine-fastdfs/storage-engine-fastdfs.iml" filepath="$PROJECT_DIR$/r-pan-framework/storage-engine/storage-engine-fastdfs/storage-engine-fastdfs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/storage-engine/storage-engine-oss/storage-engine-oss.iml" filepath="$PROJECT_DIR$/r-pan-framework/storage-engine/storage-engine-oss/storage-engine-oss.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/storage-engine/storge-engine-local/storge-engine-local.iml" filepath="$PROJECT_DIR$/r-pan-framework/storage-engine/storge-engine-local/storge-engine-local.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/stream/stream.iml" filepath="$PROJECT_DIR$/r-pan-framework/stream/stream.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/stream/stream-core/stream-core.iml" filepath="$PROJECT_DIR$/r-pan-framework/stream/stream-core/stream-core.iml" />
+      <module fileurl="file://$PROJECT_DIR$/r-pan-framework/stream/stream-rocketmq/stream-rocketmq.iml" filepath="$PROJECT_DIR$/r-pan-framework/stream/stream-rocketmq/stream-rocketmq.iml" />
+      <module fileurl="file://$PROJECT_DIR$/framework/swagger2/swagger2.iml" filepath="$PROJECT_DIR$/framework/swagger2/swagger2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/framework/web/web.iml" filepath="$PROJECT_DIR$/framework/web/web.iml" />
+    </modules>
+  </component>
+</project>

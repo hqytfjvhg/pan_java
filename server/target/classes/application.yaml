@@ -1,0 +1,133 @@
+server:
+  port: 8082
+
+spring:
+  redis:
+    database: 6
+    host: 127.0.0.1
+    port: 6379
+#    username:
+#    password: xxxx
+    timeout: 10s
+    # Redis连接池管理
+    lettuce:
+      pool:
+        # 连接池最大连接数
+        max-active: 150
+        # 连接池最大阻塞等待时间（使用负值表示没有限制）
+        max-wait: -1ms
+        # 连接池中的最大空闲连接
+        max-idle: 10
+        # 连接池中的最小空闲连接
+        min-idle: 3
+  application:
+    name: r-pan-server
+  output: #支持打印彩色
+    ansi:
+      enabled: always
+  mvc:
+    servlet:
+      load-on-startup: 1
+  servlet:
+    multipart:
+      max-file-size: 512MB
+      max-request-size: 512MB
+  datasource:
+    username: root
+    password: root
+    url: jdbc:mysql://localhost:3306/r_pan_run?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&useSSL=false&allowPublicKeyRetrieval=true
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    # 数据库连接池，使用druid
+    initial-size: 8
+    max-active: 16
+    min-idle: 8
+    max-wait: 60000
+    test-while-idle: true
+    test-on-borrow: true
+    test-on-return: false
+    validation-query: SELECT 1
+  mail:
+    # 配置 SMTP 服务器地址
+    host: smtp.qq.com
+    # 邮箱的账号
+    username: xxxx@qq.com
+    # 邮箱授权码
+    password: xxxx
+    # 邮件服务协议
+    protocol: smtp
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+
+
+
+mybatis-plus:
+  mapper-locations: classpath:mappers/**/*.xml
+#  logging:
+#    level:
+#      com.baomidou.mybatisplus.core: debug
+
+
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: '*'
+        exclude: env
+
+swagger2:
+  show: true
+  group-name: ${spring.application.name}
+  base-package: com.imooc.pan
+  title: r-pan-server docs
+  description: r-pan-server docs
+  terms-of-service-url: http://127.0.0.1:${server.port}
+  contact-name: LJM
+  contact-url: https://blog.csdn.net/weixin_53142722
+  contact-email: 1657544279@qq.com
+  version: 1.0
+
+logging:
+  file: ${user.home}/logs/${spring.application.name}/${spring.application.name}.log
+  level:
+    root: INFO
+
+#测试使用fastDfs作为底层的存储引擎  目前默认是使用服务器本机的磁盘作为存储
+#com:
+#    imooc:
+#        pan:
+#            storage:
+#                engine:
+#                  fdfs:
+#                    connect-timeout: 600
+#                    tracker-list:
+#                      - 安装了fastdfs的云主机ip:22122
+#                    group: group1
+
+# 分享链接前端跳转地址
+com:
+  imooc:
+    pan:
+#        storage:
+#            engine:
+#                oss:
+#                    bucket-name:
+#                    endpoint:
+#                    access-key-id:
+#                    access-key-secret:
+#                    auto-create-bucket: true
+        server:
+          share-prefix: http://127.0.0.1:5173/share/
+        bloom:
+          filter:
+            local:
+              items:
+                - name: SHARE_SIMPLE_DETAIL
+                  funnel-type-name: LONG
+                  expected-insertions: 10000000
+                  fpp: 0.01

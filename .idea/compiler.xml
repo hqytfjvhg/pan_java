@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="r-pan-swagger2" />
+        <module name="bloom-filter-core" />
+        <module name="swagger2" />
+        <module name="lock-core" />
+        <module name="distribution" />
+        <module name="lock-redis" />
+        <module name="storage-engine-core" />
+        <module name="core" />
+        <module name="schedule" />
+        <module name="caffeine" />
+        <module name="storage-engine-fastdfs" />
+        <module name="r-pan-core" />
+        <module name="web" />
+        <module name="storage-engine-oss" />
+        <module name="stream-core" />
+        <module name="stream-rocketmq" />
+        <module name="cache-core" />
+        <module name="r-pan-web" />
+        <module name="cache-redis" />
+        <module name="storge-engine-local" />
+        <module name="bloom-fileter-loacl" />
+        <module name="mybatis-plus" />
+        <module name="local-lock" />
+      </profile>
+      <profile name="Annotation profile for r-pan-parent" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$PROJECT_DIR$/../../repo/org/mapstruct/mapstruct-processor/1.5.2.Final/mapstruct-processor-1.5.2.Final.jar" />
+          <entry name="$PROJECT_DIR$/../../repo/org/mapstruct/mapstruct/1.5.2.Final/mapstruct-1.5.2.Final.jar" />
+          <entry name="$PROJECT_DIR$/../../repo/org/projectlombok/lombok/1.18.20/lombok-1.18.20.jar" />
+          <entry name="$PROJECT_DIR$/../../repo/org/projectlombok/lombok-mapstruct-binding/0.2.0/lombok-mapstruct-binding-0.2.0.jar" />
+          <entry name="$PROJECT_DIR$/../../repo/org/springframework/boot/spring-boot-configuration-processor/2.1.9.RELEASE/spring-boot-configuration-processor-2.1.9.RELEASE.jar" />
+        </processorPath>
+        <module name="server" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="bloom-fileter-loacl" target="8" />
+      <module name="bloom-filter" target="8" />
+      <module name="bloom-filter-core" target="8" />
+      <module name="cache" target="8" />
+      <module name="cache-core" target="8" />
+      <module name="cache-redis" target="8" />
+      <module name="caffeine" target="8" />
+      <module name="core" target="8" />
+      <module name="distribution" target="8" />
+      <module name="framework" target="8" />
+      <module name="local-lock" target="8" />
+      <module name="lock" target="8" />
+      <module name="lock-core" target="8" />
+      <module name="lock-redis" target="8" />
+      <module name="mybatis-plus" target="8" />
+      <module name="orm" target="8" />
+      <module name="r-pan" target="8" />
+      <module name="r-pan-core" target="8" />
+      <module name="r-pan-framework" target="8" />
+      <module name="r-pan-swagger2" target="8" />
+      <module name="r-pan-web" target="8" />
+      <module name="schedule" target="8" />
+      <module name="server" target="1.8" />
+      <module name="storage-engine" target="8" />
+      <module name="storage-engine-core" target="8" />
+      <module name="storage-engine-fastdfs" target="8" />
+      <module name="storage-engine-oss" target="8" />
+      <module name="storge-engine-local" target="8" />
+      <module name="stream" target="8" />
+      <module name="stream-core" target="8" />
+      <module name="stream-rocketmq" target="8" />
+      <module name="swagger2" target="8" />
+      <module name="web" target="8" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="bloom-fileter-loacl" options="-parameters" />
+      <module name="bloom-filter" options="" />
+      <module name="bloom-filter-core" options="-parameters" />
+      <module name="cache" options="" />
+      <module name="cache-core" options="-parameters" />
+      <module name="cache-redis" options="-parameters" />
+      <module name="caffeine" options="-parameters" />
+      <module name="core" options="-parameters" />
+      <module name="distribution" options="-parameters" />
+      <module name="local-lock" options="-parameters" />
+      <module name="lock" options="" />
+      <module name="lock-core" options="-parameters" />
+      <module name="lock-redis" options="-parameters" />
+      <module name="mybatis-plus" options="-parameters" />
+      <module name="orm" options="" />
+      <module name="r-pan-core" options="-parameters" />
+      <module name="r-pan-framework" options="" />
+      <module name="r-pan-swagger2" options="-parameters" />
+      <module name="r-pan-web" options="-parameters" />
+      <module name="schedule" options="-parameters" />
+      <module name="server" options="-parameters" />
+      <module name="storage-engine" options="" />
+      <module name="storage-engine-core" options="-parameters" />
+      <module name="storage-engine-fastdfs" options="-parameters" />
+      <module name="storage-engine-oss" options="-parameters" />
+      <module name="storge-engine-local" options="-parameters" />
+      <module name="stream" options="" />
+      <module name="stream-core" options="-parameters" />
+      <module name="stream-rocketmq" options="-parameters" />
+      <module name="swagger2" options="-parameters" />
+      <module name="web" options="-parameters" />
+    </option>
+  </component>
+</project>
